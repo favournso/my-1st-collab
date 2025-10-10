@@ -1,4 +1,4 @@
-1. ls — List files and directories
+ 1. ls — List files and directories
 Usage: ls
 Description: Displays the files and folders in the current directory.
 Example:ls -lS hows detailed (long) information such as file permissions, size, and modification date.
