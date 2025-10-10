@@ -1,124 +1,55 @@
 1. ls — List files and directories
-
 Usage: ls
-
 Description: Displays the files and folders in the current directory.
-
-Example:
-
-ls -l
-
-
-Shows detailed (long) information such as file permissions, size, and modification date.
+Example:ls -lS hows detailed (long) information such as file permissions, size, and modification date.
 
 2. cd — Change directory
-
-Usage: cd [directory-name]
-
+Usage: cd [directory-name
 Description: Moves you from one directory (folder) to another.
-
-Example:
-
-cd /home/user/Documents
-
-
+Example:cd /home/user/Doc9uments
 Takes you into the Documents folder.
 
 3. pwd — Print working directory
-
 Usage: pwd
-
 Description: Shows the full path of your current working directory.
-
-Example:
-
-/home/user/Desktop
+Example:/home/user/Desktop
 
 4. mkdir — Make directory
-
 Usage: mkdir [directory-name]
-
 Description: Creates a new folder.
-
-Example:
-
-mkdir projects
-
-
+Example:mkdir projects
 Creates a directory named projects.
 
 5. rm — Remove files or directories
-
 Usage: rm [file-name]
-
 Description: Deletes files or directories. Use caution — this action is irreversible.
-
-Examples:
-
-rm file.txt       # removes a file
+Examples rm file.txt       # removes a file
 rm -r foldername  # removes a directory and its contents
 
 6. cp — Copy files or directories
-
 Usage: cp [source] [destination]
-
 Description: Copies files or folders from one place to another.
-
-Example:
-
-cp notes.txt /home/user/Documents/
-
-
+Example:cp notes.txt /home/user/Documents/
 Copies notes.txt to the Documents folder.
 
 7. mv — Move or rename files
-
 Usage: mv [source] [destination]
-
 Description: Moves or renames a file or directory.
-
-Example:
-
-mv oldname.txt newname.txt
-
-
+Example:mv oldname.txt newname.txt
 Renames oldname.txt to newname.txt.
 
-8. cat — View file content
-
+8. cat — View file content 
 Usage: cat [file-name]
-
 Description: Displays the contents of a file on the terminal.
-
-Example:
-
-cat notes.txt
-
-
-Shows the contents of notes.txt.
+Example:cat notes.txt Shows the contents of notes.txt.
 
 9. chmod — Change file permissions
-
 Usage: chmod [options] [permissions] [file-name]
-
 Description: Modifies who can read, write, or execute a file.
-
-Example:
-
-chmod 755 script.sh
-
-
+Example:chmod 755 script.sh
 Gives the owner full rights, and others read/execute rights.
 
 10. sudo — Execute command as superuser (admin)
-
 Usage: sudo [command]
-
 Description: Runs commands with administrative (root) privileges.
-
-Example:
-
-sudo apt update
-
-
-Updates package information — requires admin permission.
+Example:sudo apt updateUpdates package information — requires admin permission.
